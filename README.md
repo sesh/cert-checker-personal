@@ -20,9 +20,6 @@ Use this template to create a version of the project in your Github account, the
 
 | Expiry    | Domain   |
 |-----------|----------|
-| 2027-01-01 | utils.brntn.me |
-| 2027-01-02 | runrandomly.com |
-| 2027-01-02 | www.runrandomly.com |
 | 2027-01-08 | brntn.me |
 | 2027-01-08 | www.brntn.me |
 | 2027-02-01 | basehtml.xyz |
@@ -30,18 +27,21 @@ Use this template to create a version of the project in your Github account, the
 | 2027-02-11 | fastmail.com |
 | 2027-02-20 | news.ycombinator.com |
 | 2027-02-22 | example.com |
+| 2027-03-02 | utils.brntn.me |
+| 2027-03-03 | runrandomly.com |
+| 2027-03-03 | www.runrandomly.com |
 | 2027-04-09 | abc.net.au |
 | LookupFailed | bookmarks.brntn.me |
 | LookupFailed | hn500.brntn.me |
 | LookupFailed | loginwith.space |
 | LookupFailed | www.loginwith.space |
+| LookupFailed | django-up.com |
+| LookupFailed | www.django-up.com |
 | LookupFailed | dockerwatch.net |
 | LookupFailed | www.dockerwatch.net |
 | LookupFailed | delta-v.club |
 | LookupFailed | webdevctf.com |
 | LookupFailed | www.webdevctf.com |
 | LookupFailed | clues.webdevctf.com |
-| UnknownSSLFailure | django-up.com |
-| UnknownSSLFailure | www.django-up.com |
 | UnknownSSLFailure | requestheaders.dev |
 | UnknownSSLFailure | www.requestheaders.dev |
